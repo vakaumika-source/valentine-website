@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#000000,#8b0000,#ff1e4d);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.section{
+    display:none;
+    padding:40px 20px;
+    min-height:100vh;
+}
+
+.active{
+    display:block;
+}
+
+h1{
+    font-size:38px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    margin:15px;
+    font-size:16px;
+    cursor:pointer;
+    background:white;
+    color:#ff1e4d;
+    font-weight:bold;
+}
+
+/* 🎁 Gift Boxes */
+.gifts{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.gift-box{
+    width:120px;
+    height:120px;
+    background:#ff1e4d;
+    position:relative;
+    cursor:pointer;
+    transition:0.3s;
+    border-radius:10px;
+}
+
+/* Ribbon vertical */
+.gift-box::before{
+    content:"";
+    position:absolute;
+    width:20px;
+    height:100%;
+    background:white;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* Ribbon horizontal */
+.gift-box::after{
+    content:"";
+    position:absolute;
+    height:20px;
+    width:100%;
+    background:white;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+/* Bow */
+.bow{
+    position:absolute;
+    top:-20px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:30px;
+}
+
+.gift-box:hover{
+    transform:scale(1.1) rotate(-3deg);
+}
+
+/* Heart image */
+.heart-img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    clip-path:polygon(
+        50% 90%, 
+        0 50%, 
+        20% 15%, 
+        50% 30%, 
+        80% 15%, 
+        100% 50%
+    );
+}
+
+/* Polaroid */
+.polaroid{
+    background:white;
+    padding:10px;
+    width:220px;
+    box-shadow:0 0 25px rgba(0,0,0,0.7);
+}
+
+.polaroid img{
+    width:100%;
+}
+
+.frame{
+    background:white;
+    color:#ff1e4d;
+    padding:25px;
+    border-radius:20px;
+    width:260px;
+    box-shadow:0 0 25px rgba(255,0,0,0.4);
+}
+
+/* Award */
+.award{
+    font-size:28px;
+    font-weight:800;
+}
+
+.name{
+    font-family:'Great Vibes',cursive;
+    font-size:55px;
+}
+
+.coupon{
+    background:white;
+    color:#ff1e4d;
+    padding:20px;
+    margin:20px auto;
+    width:220px;
+    border-radius:20px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.coupon:hover{
+    transform:scale(1.1);
+}
+
+.big-heart{
+    font-size:120px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Start -->
+<div id="start" class="section active">
+<h1>Hiii Loveee <br>
+Nikosam okati chesanu ❤️</h1>
+<button onclick="show('giftsPage')">Chustha</button>
+<button onclick="show('noPage')">Chudanu</button>
+</div>
+
+<!-- No -->
+<div id="noPage" class="section">
+<h1>Endhuku no ani click chesav 😏 Muskoni chudu ❤️</h1>
+<button onclick="show('giftsPage')">Chustha</button>
+</div>
+
+<!-- Gifts -->
+<div id="giftsPage" class="section">
+<h1>Gift for you 🎁</h1>
+<p>Click any gift to open</p>
+
+<div class="gifts">
+<div class="gift-box" onclick="show('gift1')">
+<div class="bow">🎀</div>
+</div>
+
+<div class="gift-box" onclick="show('gift2')">
+<div class="bow">🎀</div>
+</div>
+
+<div class="gift-box" onclick="show('gift3')">
+<div class="bow">🎀</div>
+</div>
+</div>
+</div>
+
+<!-- Gift 1 -->
+<div id="gift1" class="section">
+<img src="photo1.jpg" class="heart-img">
+<h2>Happy Valentines Day Bhavyammaa 🤍🫶❤️</h2>
+<button onclick="show('gift2')">Next Gift</button>
+</div>
+
+<!-- Gift 2 -->
+<div id="gift2" class="section">
+<div style="display:flex; justify-content:center; align-items:center; gap:40px; flex-wrap:wrap;">
+<div class="polaroid">
+<img src="photo2.jpg">
+</div>
+
+<div class="frame">
+<p>Dear Love,<br><br>
+ Hiiii bhavyaa...❤️<br><br>
+ Niku nenu already chala cheppesanu . I know mana idharam chala sarlu godava padam malla kurchoni matladukoni solve chesukunam.<br>
+ Prathi sari same feeling nuvu ikkada uninte bagundu.... nenu inka chala happiee ga undedhani. I am missing you so much bhafuuuu.
+ Ela untunano kuda ardham kavatledhu.... ee madhya chala ekkuva gurthu vasthunav bhavya mundhu kante.... ekkuva kalavali ani anipistandhi kani kalavalekha pothuna.
+ Naku nene emo emo alochinchi ninnu dhooram ga petina koni sarlu . So sorry<br>
+ Ni valle nenu share chesukovadam start chesina. Chala marina nenu ni valla ante manchi gane le. I know niku ippuud boyfriend vachadu. You are vey happy with him. I hope mi idharu ilane undali<br>
+ You know I'll always love you . And I miss you so much.
+ 
+</p>
+</div>
+</div>
+
+<button onclick="show('gift3')">Click here to Open 3rd Gift</button>
+</div>
+
+<!-- Gift 3 -->
+<div id="gift3" class="section">
+<div class="award">💖 BEST GIRLFRIEND AWARD 💖</div>
+<p>This award is presented to:</p>
+<div class="name">Bhavya</div>
+
+<p style="max-width:500px;margin:auto;">
+You are the most precious thing that I have with me. 
+Nuvu lekapoyinte I will be even more happier ani anta anukuntunava...kadhu, asalu kadhu.
+Nuvu undu natho chaalu.😘
+I just wanna say thank you so much for always being there for me when I needed you the most. 🫶
+</p>
+
+<button onclick="show('coupons')">Next Page</button>
+</div>
+
+<!-- Coupons -->
+<div id="coupons" class="section">
+<h1 style="font-family:'Great Vibes',cursive;">Love Coupons 💌</h1>
+<p>Use them freely whenever we meet ❤️</p>
+
+<div class="coupon" onclick="alert('Huggggggg 🤗🤗🤗🤗')">
+Unlimited Hugs 🤗
+</div>
+
+<div class="coupon" onclick="alert('Kissssss 😘😘😘😘')">
+Unlimited Kisses 😘
+</div>
+
+<button onclick="show('last')">Final Page</button>
+</div>
+
+<!-- Last -->
+<div id="last" class="section">
+<div class="big-heart">❤️</div>
+<h1>Loveeeeeeeeee you so much bhafuluuuu ❤️. Once Again happy valentines day.</h1>
+</div>
+
+<script>
+function show(id){
+    var sections=document.querySelectorAll('.section');
+    sections.forEach(s=>s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
